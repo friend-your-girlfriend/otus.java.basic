@@ -9,35 +9,26 @@ public class Main {
 
     public static void selectMethod() {
         do {
-            int a = (int) (Math.random() * 30 + 1);
-            int b = (int) (Math.random() * 30 + 1);
+            int a = (int) (Math.random() * 10 + 1);
+            int b = (int) (Math.random() * 100 + 1);
             int c = (int) (Math.random() * 30 + 1);
 
             printMenu();
             int number = new Scanner(System.in).nextInt();
 
             switch (number) {
-                case 1:
-                    greetings();
-                    break;
-                case 2:
-                    checkSign(a, b, c);
-                    break;
-                case 3:
-                    selectColor(a);
-                    break;
-                case 4:
-                    compareNumbers(a, b);
-                    break;
-                case 5:
-                    addOrSubtractAndPrint(a, b, true);
-                    break;
-                case 6:
-                    addOrSubtractAndPrint(a, b, false);
-                    break;
-                case 0:
+                case 1 -> greetings();
+
+                case 2 -> checkSign(a, b, c);
+                case 3 -> selectColor(a);
+                case 4 ->compareNumbers(a, b);
+                case 5 -> addOrSubtractAndPrint(a, b, true);
+                case 6 -> addOrSubtractAndPrint(a, b, false);
+                case 0 -> {
                     return;
+                }
             }
+
         } while (true);
     }
 
