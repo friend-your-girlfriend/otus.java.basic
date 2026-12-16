@@ -14,9 +14,7 @@ public class Main {
             int c = (int) (Math.random() * 30 + 1);
 
             printMenu();
-
-            String input = new Scanner(System.in).nextLine();
-            int number = Integer.parseInt(input);
+            int number = new Scanner(System.in).nextInt();
 
             switch (number) {
                 case 1:
